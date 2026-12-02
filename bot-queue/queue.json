@@ -2,7 +2,7 @@
   "version": 1,
   "timeZone": "America/New_York",
   "createdAt": "2026-09-20T03:30:06.965Z",
-  "updatedAt": "2026-11-30T21:16:12.846Z",
+  "updatedAt": "2026-12-02T08:50:12.793Z",
   "entries": [
     {
       "id": 500,
@@ -3393,11 +3393,11 @@
       "hour": 12,
       "slotLabel": "Tuesday, December 1 · 12:00 PM ET",
       "cardPath": "drafts/01/card.png",
-      "state": "queued",
+      "state": "posted",
       "source": "automatic-december-2026",
-      "postedAt": null,
-      "tweetId": null,
-      "tweetUrl": null
+      "postedAt": "2026-12-02T08:50:12.793Z",
+      "tweetId": "2128049079930486853",
+      "tweetUrl": "https://x.com/90minutemovie/status/2128049079930486853"
     },
     {
       "id": 804150,
