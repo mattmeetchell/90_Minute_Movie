@@ -1,10 +1,6 @@
 name: Movie bot publisher
 
 on:
-  schedule:
-    # Check off the hour so a delayed GitHub schedule can still recover a due
-    # entry that day. publish-queue.mjs sends nothing unless a queue item is due.
-    - cron: '7 * * * *'
   workflow_dispatch:
     inputs:
       live_post:
